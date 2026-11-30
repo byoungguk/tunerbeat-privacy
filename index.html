@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>튜너 메트로놈 개인정보처리방침</title>
+<style>
+  :root { --ink:#1a1b24; --sub:#464655; --line:#dcdbe8; --accent:#2b2f6b; --bg:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e3e1ec; --sub:#b0aec0; --line:#2c2d3d; --accent:#b9bdff; --bg:#111220; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; line-height:1.8; font-size:18px; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+  .sub { color:var(--sub); }
+  table { border-collapse:collapse; width:100%; font-size:1rem; }
+  th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  th { background:color-mix(in srgb, var(--accent) 10%, transparent); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>튜너 메트로놈 개인정보처리방침</h1>
+<p class="sub">시행일: 2026년 11월 30일</p>
+
+<p>"튜너 메트로놈"(이하 "앱")은 악기 튜너, 메트로놈, 기준음, 연습 시간 기록을 제공하는 무료 앱입니다.
+앱은 회원가입이 없고 개발자가 운영하는 서버도 없습니다. 모든 기능은 휴대폰 안에서 이루어집니다.</p>
+
+<h2>1. 마이크 (튜너)</h2>
+<ul>
+  <li>마이크 권한은 튜너 화면에서 안내를 보여 드린 뒤 "마이크 허용하기"를 누를 때만 요청합니다. 허용하지 않아도 메트로놈, 기준음, 연습 기록은 그대로 쓸 수 있습니다.</li>
+  <li>마이크로 들어온 소리는 음의 높이(주파수)를 계산하는 데에만 쓰고 곧바로 버립니다. <strong>녹음 파일로 저장하지 않고, 어디로도 전송하지 않습니다.</strong></li>
+  <li>튜너 화면을 벗어나거나 앱이 화면 뒤로 가면 마이크를 바로 끕니다.</li>
+</ul>
+
+<h2>2. 메트로놈과 알림</h2>
+<p>메트로놈 소리는 앱 안에서 만들어 냅니다. 메트로놈이 울리는 동안에만 화면이 꺼져도 박자가 이어지도록 "미디어 재생" 알림을 표시하며, 알림에서 바로 멈출 수 있습니다.
+알림 권한(Android 13 이상)은 메트로놈을 처음 시작할 때 한 번만 여쭙고, 허용하지 않아도 메트로놈은 울립니다.</p>
+
+<h2>3. 기기 안에만 저장되는 정보</h2>
+<ul>
+  <li>연습 시간 기록(날짜별 연습 시간, 최근 약 4개월): 휴대폰 안에만 저장됩니다.</li>
+  <li>설정(기준음 A4, 음 이름 표기, 메트로놈 소리와 빠르기, 화면 켜 두기, 고른 악기): 휴대폰 안에만 저장됩니다.</li>
+</ul>
+<p>이 정보는 휴대폰 자동 클라우드 백업에서도 제외되며, 앱을 삭제하면 함께 삭제됩니다.</p>
+
+<h2>4. 광고 (Google AdMob)</h2>
+<p>앱은 무료 운영을 위해 연습 기록과 설정 화면에 Google AdMob 광고를 표시합니다. 광고 제공을 위해 Google 은 다음 정보를 수집·처리할 수 있습니다.</p>
+<table>
+  <tr><th>정보</th><th>목적</th></tr>
+  <tr><td>광고 ID (기기 광고 식별자)</td><td>광고 표시, 광고 성과 측정, 부정 사용 방지</td></tr>
+  <tr><td>IP 주소에 따른 대략적인 위치</td><td>광고 표시, 부정 사용 방지</td></tr>
+  <tr><td>광고 상호작용, 앱 진단 정보</td><td>광고 성과 측정, 오류 분석</td></tr>
+</table>
+<p>유럽경제지역, 영국, 스위스 등 동의가 필요한 지역에서는 광고 동의 화면(Google UMP)을 표시하며, 앱 설정에서 언제든 바꿀 수 있습니다.
+휴대폰 설정에서 광고 ID 를 재설정하거나 삭제할 수 있습니다.
+Google 의 데이터 처리 방식: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<p>마이크 소리와 연습 기록은 광고 SDK 에 전달되지 않습니다.</p>
+
+<h2>5. 권한</h2>
+<table>
+  <tr><th>권한</th><th>용도</th></tr>
+  <tr><td>마이크</td><td>튜너의 음높이 계산 (녹음, 저장, 전송 없음)</td></tr>
+  <tr><td>포그라운드 서비스 (미디어 재생)</td><td>메트로놈이 울리는 동안 화면이 꺼져도 박자 유지</td></tr>
+  <tr><td>알림</td><td>메트로놈 재생 알림과 정지 단추</td></tr>
+  <tr><td>인터넷, 네트워크 상태, 광고 ID</td><td>광고 표시 (광고 SDK)</td></tr>
+</table>
+<p>연락처, 위치, 사진, 저장소 권한은 요청하지 않습니다.</p>
+
+<h2>6. 아동</h2>
+<p>앱은 13세 미만 아동을 대상으로 하지 않습니다.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:jjangkbg@gmail.com">jjangkbg@gmail.com</a></p>
+
+<h2>8. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.</p>
+</main>
+</body>
+</html>
